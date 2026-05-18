@@ -2,7 +2,6 @@
 <p align="left">
 I'm Wisdan from Norway 👋 <br><br>
 🎓 I'm completing a bachelor's degree in programming in spring 2026. <br>
-🧑‍🏫 I also work as a student assistant.  <br>
 ⚡ In my free time, I enjoy working out or reading.
 </p>
 
